@@ -61,10 +61,7 @@ Python (optional) – For connecting database (if used)
 
 🚀 How to Run
 
-🚀 How to Run
-
 Clone the repository - git clone https://github.com/Md-zulkar/Onlinebookstore_SQL_project.git
-
 
 
 
@@ -73,6 +70,7 @@ Clone the repository - git clone https://github.com/Md-zulkar/Onlinebookstore_SQ
 Md Zulkar Nain
 🎓 B.Tech (CSE-AIML) | 🧠 Passionate about Machine Learning & Databases
 📫 Connect on LinkedIn: linkedin.com/in/md-zulkar-nain
+
 
 
 
